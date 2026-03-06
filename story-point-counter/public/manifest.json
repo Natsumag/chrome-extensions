@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Story Point Counter",
+  "version": "1.0.0",
+  "description": "Jiraスプリントのストーリーポイントを集計",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Story Points"
+  },
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["*://*.atlassian.net/*"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.atlassian.net/jira/software/*/backlog*",
+        "*://*.atlassian.net/jira/software/projects/*/boards/*/backlog*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "jira-sprint-point-counter",
+  "version": "1.0.0",
+  "description": "Jiraスプリントのストーリーポイントを集計するChrome拡張機能",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node --watch build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/chrome": "^0.0.317",
+    "esbuild": "^0.25.0",
+    "eslint": "^10.0.2",
+    "globals": "^17.4.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.56.1"
+  }
+}
